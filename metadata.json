@@ -1,0 +1,5 @@
+{
+  "name": "s-desk",
+  "description": "A support system application with OTP-based authentication and project management.",
+  "requestFramePermissions": []
+}
